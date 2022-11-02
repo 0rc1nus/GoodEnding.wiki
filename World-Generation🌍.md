@@ -16,7 +16,6 @@
 * Added tall grass patches
 * Added fallen birch log
 * Added pollenflake patch
-* Added birch fallen log
 
 # New Biomes 
 
