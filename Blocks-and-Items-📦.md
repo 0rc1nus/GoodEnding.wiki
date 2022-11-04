@@ -3,6 +3,7 @@
 
 ## Cypress Woodset 
 * Similar to other vanilla woodsets which includes planks, stairs, slabs... etc
+* Cypress Saplings are waterloggable
 
 ## Large Lily Pads 
 * Similar to vanilla lily pads but you can place blocks on top of them
