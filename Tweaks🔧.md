@@ -6,3 +6,8 @@
 * The color of lily pads will adapt to different biome foliage color. Similarly, to how leaves work in vanilla.
 ## Soundtracks
 * Added "lily pads" soundtrack to jungles, forests, lush caves, swamp, and the menu screen.
+## Sapling Additions
+* Planting an oak sapling on top of a mud will grow a muddy oak tree.
+* Planting an oak sapling on top of a podzol will grow a fancy oak tree.
+* Planting a dark oak sapling on top of a podzol will grow a fancy dark oak tree.
+* Surrounding a birch sapling with tall grasses will grow a new tall birch tree.
