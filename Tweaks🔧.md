@@ -4,3 +4,5 @@
 ## Lily pad color
 ![2022-11-04_17 29 21](https://user-images.githubusercontent.com/76800218/199939394-6007a84a-a7c6-45cb-9719-dbbfc58b5ab9.png)
 * The color of lily pads will adapt to different biome foliage color. Similarly, to how leaves work in vanilla.
+## Soundtracks
+* Added "lily pads" soundtrack to jungles, forests, lush caves, swamp, and the menu screen.
